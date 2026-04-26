@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">初霁天气</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="title_activity_music">MusicActivity</string>
+    
+    <!-- 个人中心相关字符串 -->
+    <string name="profile_center">个人中心</string>
+    <string name="personal_info">个人信息</string>
+    <string name="settings">设置</string>
+    <string name="switch_account">切换账号</string>
+    <string name="logout">退出登录</string>
+    <string name="about">关于</string>
+</resources>
